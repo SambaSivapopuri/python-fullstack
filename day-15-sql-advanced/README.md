@@ -23,3 +23,13 @@ python run_sql.py
 1. Count students in each department, including empty departments.
 2. Find the topper of each department.
 3. Find the second highest marks.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `names_with_dept` | employee name and department name, ordered by employee name. |
+| Intermediate | `dept_totals` | department name and total salary (0 if nobody), ordered by department name. |
+| Advanced | `second_highest` | the second highest salary (one value). |

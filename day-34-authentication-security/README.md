@@ -25,3 +25,13 @@ python app.py
 ## Practice
 1. Add an admin-only route.
 2. Why should the token expire?
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `hash_password` | return a secure hash of the password. |
+| Intermediate | `read_token` | return the data inside a token made by signer, or None if invalid or older than 1 hour. |
+| Advanced | `can` | 'admin' may read, write, delete; 'student' may only read; others nothing. |

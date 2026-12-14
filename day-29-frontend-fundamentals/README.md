@@ -26,3 +26,7 @@ Open `index.html` in a browser.
 ## Practice
 1. Add a delete button for each item.
 2. Stack the form vertically on small screens.
+
+## Basic to advanced
+1. **Learn:** run `node levels.js` and read [levels.js](levels.js).
+2. **Practice:** complete [practice.js](practice.js), then run `node practice.js` until every line says PASS.

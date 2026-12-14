@@ -30,3 +30,13 @@ Open http://localhost:8000, then press F12 and look at the **Network** tab. Stop
 ## Practice
 1. What status code do you get for `/abc`?
 2. List the headers your browser sends.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `path_of` | return the path part of a URL. |
+| Intermediate | `status_family` | 'success' for 2xx, 'redirect' 3xx, 'client error' 4xx, 'server error' 5xx. |
+| Advanced | `parse_request_line` | 'GET /a?x=1 HTTP/1.1' -> ('GET', '/a', {'x': '1'}) |

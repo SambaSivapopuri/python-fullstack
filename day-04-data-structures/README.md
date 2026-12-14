@@ -30,3 +30,13 @@ An API sends data as JSON, which looks almost exactly like Python dictionaries a
 1. Reverse a string and check whether it is a palindrome.
 2. Find the largest and second largest number in a list.
 3. Count how often each word appears in a sentence, using a dictionary.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `is_palindrome` | ignore case and spaces. |
+| Intermediate | `word_count` | return {word: count}, ignoring case. |
+| Advanced | `group_anagrams` | return lists of words made of the same letters, in first-seen order. |

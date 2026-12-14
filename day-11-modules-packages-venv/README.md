@@ -32,3 +32,13 @@ python main.py
 1. Create a virtual environment and install `requests`.
 2. Add a `tax.py` module to the `shop` package.
 3. What does `if __name__ == "__main__":` do? (Code under it runs only when that file is run directly.)
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `hypotenuse` | use the math module. |
+| Intermediate | `in_venv` | True when running inside a virtual environment. |
+| Advanced | `call` | import a module by name (importlib) and call the named function. |

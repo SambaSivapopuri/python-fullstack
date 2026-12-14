@@ -46,3 +46,14 @@ With the Day 39 backend running:
 ```
 python smoke_test.py http://127.0.0.1:5000
 ```
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `two_sum` | return the indexes of two numbers that add up to target, as a tuple. |
+| Intermediate | `balanced` | are the brackets ()[]{} balanced? |
+| Advanced | `put` | store the value; when full, drop the least recently used key. |
+| Advanced | `get` | return the value (or None) and mark the key as recently used. |

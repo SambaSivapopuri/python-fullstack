@@ -32,3 +32,7 @@ package.json   packages and scripts
 ## Practice
 1. Add a "decrease" button that never goes below zero.
 2. Create a `ProfileCard` component with name and photo props.
+
+## Basic to advanced
+1. **Learn:** copy [src/Levels.jsx](src/Levels.jsx) over `App.jsx` in your Vite project and study the three levels.
+2. **Practice:** copy [src/Practice.jsx](src/Practice.jsx) over `App.jsx`, complete each task and test it in the browser.

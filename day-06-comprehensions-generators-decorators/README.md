@@ -25,3 +25,13 @@ You will see this in Flask: `@app.route("/")`.
 1. Make a dictionary comprehension of numbers 1 to 5 and their cubes.
 2. Write a generator for even numbers.
 3. Write a decorator that reports how long a function takes.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `even_squares` | squares of even numbers below limit, using a comprehension. |
+| Intermediate | `fibonacci` | endless generator 0, 1, 1, 2, 3, 5... |
+| Advanced | `memoize` | decorator that remembers results, so func runs once per argument. |

@@ -38,3 +38,13 @@ Indentation (4 spaces) tells Python which lines belong to the block.
 1. Print the multiplication table of any number.
 2. Check whether a number is prime.
 3. Print an inverted triangle and a number triangle.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `grade` | 90+ 'A', 75+ 'B', 40+ 'C', otherwise 'F'. |
+| Intermediate | `pyramid` | return a list of lines of a star pyramid, e.g. 2 -> [' *', '***'] |
+| Advanced | `primes_up_to` | return all prime numbers up to and including limit. |

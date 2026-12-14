@@ -27,3 +27,13 @@ python -c "import secrets; print(secrets.token_hex(32))"
 
 ## Practice
 1. Run `config.py` without `SECRET_KEY`. Why is it good that it stops?
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `get_port` | return env PORT as an int, 5000 if missing. |
+| Intermediate | `get_flag` | True for 'true', '1' or 'yes' in any case, otherwise False. |
+| Advanced | `missing` | sorted names that are absent or empty. |

@@ -19,3 +19,13 @@ Forgetting `commit()`: the data disappears when the connection closes.
 ## Practice
 1. Read a name and marks with `input()` and save them.
 2. Print all records as a neat table.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `create_table` | create table student(name TEXT, marks INTEGER). |
+| Intermediate | `add_students` | insert a list of (name, marks) tuples and commit. |
+| Advanced | `as_dicts` | return all students as dicts, ordered by name. |

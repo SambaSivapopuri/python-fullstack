@@ -44,3 +44,13 @@ python hello.py
 ## Practice
 1. Change `hello.py` to print your name, college and goal.
 2. Name the frontend, backend and database parts of a food delivery app.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `greeting` | return the text  Hello, Full Stack |
+| Intermediate | `layer` | part is 'React', 'Flask' or 'SQLite'. Return 'frontend', 'backend' or 'database'. |
+| Advanced | `python_is_modern` | return True if the running Python is 3.10 or newer (use sys.version_info). |

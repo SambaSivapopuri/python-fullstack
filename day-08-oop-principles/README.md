@@ -17,3 +17,13 @@
 1. Make `Shape` abstract, with `Circle` and `Square` children.
 2. Add a `CurrentAccount` that allows an overdraft.
 3. Try `Account()` directly and read the error.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `area` | area of the square. |
+| Intermediate | `area` | area of the circle, using 3.14159. |
+| Advanced | `largest` | return the shape with the biggest area (polymorphism). |

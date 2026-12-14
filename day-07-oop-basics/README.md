@@ -22,3 +22,13 @@ One house plan can build many houses.
 1. Create a `Book` class with title, author and price.
 2. Create a `Rectangle` class with `area()` and `perimeter()`.
 3. Count how many objects were created, using a class attribute.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `__init__` | store width and height. |
+| Intermediate | `area` | return the area. |
+| Advanced | `__eq__` | two rectangles are equal when their areas are equal. |

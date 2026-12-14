@@ -23,3 +23,13 @@ The data is held in memory, so it resets when the server restarts. Days 27 and 2
 ## Practice
 1. Add filtering: `/students?name=asha`.
 2. Require a `course` field.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `add_list` | GET /books returns the list. |
+| Intermediate | `add_search` | GET /search?author=A returns only that author's books. |
+| Advanced | `add_create` | POST /books needs title and author (else 400); add with the next id and return 201. |

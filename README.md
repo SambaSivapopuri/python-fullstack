@@ -3,8 +3,18 @@
 **Outcome:** build, connect, test and deploy a web application with a Python Flask backend, a React frontend and a relational database.
 
 ## How to use this material
-Each day has its own folder. Read its `README.md`, run the code, then do the practice tasks.
+Each day has its own folder. Follow the same four steps:
+
+1. Read the day's `README.md`.
+2. **Learn:** run `levels.py` (basic, intermediate, advanced).
+3. **Practice:** complete `practice.py` and run it. `TODO` means not written yet, `FAIL` means try again, `PASS` means correct.
+4. Try the practice questions at the end of the lesson.
+
+Days 29 to 32 use JavaScript and React files instead; their READMEs explain the steps.
 Type the code yourself instead of copying it. Breaking it and fixing it is how you learn.
+
+## Topic-wise lessons
+For full beginner-to-advanced coverage of Python, SQL, templates, Flask and REST API, see [topics/](topics/README.md).
 
 ## Setup
 Install Python, VS Code, Git and Node.js (see Day 1). For Flask days, create one virtual environment here:

@@ -41,3 +41,13 @@ npm run dev
 - Edit a task title
 
 Note: the token is kept in React state, so refreshing the page logs you out. Discuss the trade-offs of other storage choices.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `search` | tasks whose title contains word, ignoring case. (New feature: search) |
+| Intermediate | `by_priority` | unfinished first, then priority 1, 2, 3. |
+| Advanced | `overdue` | titles of unfinished tasks whose due date 'YYYY-MM-DD' is before today. |

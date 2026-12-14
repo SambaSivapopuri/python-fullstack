@@ -36,3 +36,13 @@ name                   id (PK)      <---------  course_id  (FK)      title
 python run_sql.py
 ```
 [schema.sql](schema.sql) builds the design above. Try adding an enrollment for student 99 and read the error.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `member_table` | SQL that creates table member with id (primary key) and name. |
+| Intermediate | `loan_table` | SQL for table loan(id, member_id referencing member(id)). |
+| Advanced | `enrollment_table` | table enrollment(student_id, course_id) where the pair is the primary key. |

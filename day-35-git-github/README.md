@@ -51,3 +51,13 @@ node_modules/
 ```
 python git_practice.py
 ```
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `first_commit` | init a repo on branch main, create readme.txt and commit it. |
+| Intermediate | `make_branch` | create a branch with this name and switch to it. |
+| Advanced | `merge_into_main` | switch to main and merge the branch. |

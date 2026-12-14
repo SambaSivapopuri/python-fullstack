@@ -26,3 +26,13 @@ my_app/
 ## Practice
 1. Add an `/about` page.
 2. Add a `/contact` page with your details.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `add_home` | add route / returning 'Welcome'. |
+| Intermediate | `add_about` | add route /about returning JSON {"course": "Flask"}. |
+| Advanced | `create_app` | factory that returns a new app with config APP_NAME and route /name showing it. |

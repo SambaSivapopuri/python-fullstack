@@ -36,3 +36,13 @@ A bare `except:` hides real bugs. Name the exception you expect.
 ## Practice
 1. Keep asking for a number until the user types a valid one.
 2. Create `InvalidAgeError` for ages below 18.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `safe_int` | convert to int; return default if it is not a number. |
+| Intermediate | `check_age` | raise AgeError if age < 18, otherwise return age. |
+| Advanced | `retry` | call func until it works; after the last failed attempt, let the error through. |

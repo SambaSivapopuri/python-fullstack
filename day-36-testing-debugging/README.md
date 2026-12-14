@@ -24,3 +24,13 @@ pytest -v
 ## Practice
 1. Break `discount()` and see which test fails.
 2. Add a test for a price of zero.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `average` | fix for empty lists: return 0. |
+| Intermediate | `last_n` | last n items. Careful: n = 0 must give [] (test the edge case). |
+| Advanced | `notify_all` | call mailer.send(user) for every user; return how many succeeded (errors are skipped). |

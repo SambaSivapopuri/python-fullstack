@@ -36,3 +36,13 @@ print(f"You scored {marks}")
 1. Find the area and perimeter of a rectangle.
 2. Convert Celsius to Fahrenheit: `F = C * 9/5 + 32`.
 3. Split a restaurant bill equally among friends.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `area` | return the area of a rectangle. |
+| Intermediate | `to_hours_minutes` | 130 -> '2h 10m' |
+| Advanced | `is_leap` | leap year rule using only and / or / not. |

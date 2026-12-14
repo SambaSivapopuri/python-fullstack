@@ -42,3 +42,13 @@ pip install -r requirements.txt
 python app.py
 ```
 Open http://localhost:8000/health. Stop with Ctrl+C.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `add_health` | GET /health returns {"status": "ok"}. |
+| Intermediate | `add_security` | every response has header X-Frame-Options: DENY. |
+| Advanced | `add_not_found` | unknown URLs return JSON {"error": "not found"} with status 404. |

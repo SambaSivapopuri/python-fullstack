@@ -23,3 +23,13 @@ python app.py
 ## Practice
 1. Turn these operations into REST routes.
 2. Design a many-to-many link between students and courses.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `create_author` | save an author together with their books. |
+| Intermediate | `author_of` | return the author's name for a book title. |
+| Advanced | `delete_author` | delete the author (the books go too) and return how many books remain. |

@@ -30,3 +30,13 @@ JSON uses double quotes and `true`, `false`, `null`.
 1. Design the URLs for a library API.
 2. Choose a status code for: wrong password, missing book, book added.
 3. Run `python json_demo.py`.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `to_json` | convert the dict to a JSON string. |
+| Intermediate | `status_for` | 404 if not found; else POST 201, DELETE 204, others 200. |
+| Advanced | `paginate` | return {"data": [...], "page": page, "pages": total_pages}. |

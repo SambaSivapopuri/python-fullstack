@@ -32,3 +32,13 @@ python main.py
 1. Write `is_even(n)`.
 2. Find the nth Fibonacci number using recursion.
 3. Add `divide()` to the calculator and handle division by zero.
+
+## Basic to advanced
+1. **Learn:** run `python levels.py` and read [levels.py](levels.py).
+2. **Practice:** complete [practice.py](practice.py), then run `python practice.py`.
+
+| Level | Function | Task |
+|---|---|---|
+| Basic | `average` | average of any number of values; 0 when there are none. |
+| Intermediate | `flatten` | use recursion. [1, [2, [3]]] -> [1, 2, 3] |
+| Advanced | `make_counter` | return a function that gives 1, 2, 3... on each call (closure with nonlocal). |
