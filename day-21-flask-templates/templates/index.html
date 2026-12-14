@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Students{% endblock %}
+{% block content %}
+<h1>Students</h1>
+<ul>
+  {% for student in students %}
+    <li class="{{ 'pass' if student.marks >= 40 else 'fail' }}">
+      {{ student.name }}: {{ student.marks }}
+    </li>
+  {% else %}
+    <li>No students yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
